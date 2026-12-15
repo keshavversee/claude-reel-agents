@@ -1,0 +1,10 @@
+Studio/.secrets/
+Publishing/.secrets/
+**/*.key
+.env
+Raw/
+Exports/
+*.mp4
+*.wav
+node_modules/
+__pycache__/

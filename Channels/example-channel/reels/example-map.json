@@ -1,0 +1,244 @@
+{
+ "id": "2026-12-16-0900-claude-instagram",
+ "template": "map",
+ "title": "Claude ko Instagram se connect karo, free",
+ "caption": "Claude ab tumhara Instagram sambhalega 📲\n\n1️⃣ Metricool pe free account + Instagram (Business/Creator) jodo\n2️⃣ Claude → Customize → Connectors → \"Metricool\" search\n3️⃣ Connect → login → Grant Access\n4️⃣ Bolo: \"meri top 3 reels batao, kal best time pe post schedule karo\"\nPost se pehle Claude tumse confirm karega.\n\nUs dost ko bhejo jo roz posting bhool jaata hai 😅\nComment karo INSTA, poore steps DM mein 📩",
+ "hashtags": [
+  "#claudeai",
+  "#instagramtips",
+  "#metricool",
+  "#aitools",
+  "#socialmedia",
+  "#aihindi",
+  "#keshavtechai"
+ ],
+ "freebie_keyword": "INSTA",
+ "map": {
+  "title": "CLAUDE + _Instagram_ [i]",
+  "hub": {
+   "label": "Claude",
+   "icon": "bolt"
+  },
+  "nodes": [
+   {
+    "label": "Metricool Free",
+    "icon": "users",
+    "subs": [
+     {
+      "label": "Free plan",
+      "icon": "star"
+     },
+     {
+      "label": "Instagram",
+      "icon": "camera"
+     }
+    ],
+    "card": {
+     "type": "list",
+     "title": "Account",
+     "rows": [
+      [
+       "Plan",
+       "Free"
+      ],
+      [
+       "Instagram",
+       "Creator ✓"
+      ]
+     ]
+    }
+   },
+   {
+    "label": "Connectors",
+    "icon": "search",
+    "subs": [
+     {
+      "label": "Customize",
+      "icon": "pencil"
+     },
+     {
+      "label": "Search",
+      "icon": "search"
+     }
+    ],
+    "card": {
+     "type": "prompt",
+     "title": "Connectors",
+     "text": "Metricool"
+    }
+   },
+   {
+    "label": "Grant Access",
+    "icon": "lock",
+    "subs": [],
+    "card": {
+     "type": "list",
+     "title": "Metricool login",
+     "rows": [
+      [
+       "Login",
+       "✓"
+      ],
+      [
+       "Grant Access",
+       "✓"
+      ]
+     ]
+    }
+   },
+   {
+    "label": "Bas bolo",
+    "icon": "chat",
+    "subs": [
+     {
+      "label": "Analytics",
+      "icon": "table"
+     },
+     {
+      "label": "Schedule",
+      "icon": "calendar"
+     }
+    ],
+    "card": {
+     "type": "chat",
+     "title": "Claude",
+     "messages": [
+      {
+       "me": true,
+       "text": "Meri top 3 reels batao, kal best time pe post karo"
+      },
+      {
+       "text": "Top: Portfolio reel. Kal 7:10 PM schedule karun? ✅"
+      }
+     ]
+    }
+   },
+   {
+    "label": "Dost ko bhejo",
+    "icon": "send",
+    "subs": [],
+    "card": {
+     "type": "list",
+     "title": "Share",
+     "rows": [
+      [
+       "Roz posting bhoolne wala dost",
+       "→"
+      ]
+     ]
+    }
+   },
+   {
+    "label": "Comment",
+    "icon": "chat",
+    "subs": [],
+    "card": {
+     "type": "comment",
+     "title": "DM mein steps",
+     "keyword": "INSTA"
+    }
+   }
+  ]
+ },
+ "beats": [
+  {
+   "say": "Claude अब तुम्हारा Instagram खुद संभाल सकता है, analytics से लेकर post schedule तक.",
+   "cap": "Claude ab tumhara Instagram khud sambhal sakta hai, analytics se lekar post schedule tak.",
+   "focus": "hub",
+   "reveal": "all",
+   "chip": "FREE · 4 STEPS"
+  },
+  {
+   "say": "इसके लिए एक free tool चाहिए, Metricool.",
+   "cap": "Iske liye ek free tool chahiye, Metricool.",
+   "focus": "keep",
+   "chip": "FREE PLAN",
+   "panel": {
+    "type": "apps",
+    "title": "Bas ye 3 chahiye",
+    "items": [
+     {
+      "label": "Claude",
+      "icon": "bolt",
+      "color": "#FF6B2C"
+     },
+     {
+      "label": "Metricool",
+      "icon": "table",
+      "color": "#4C8DFF"
+     },
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "color": "#FF4F9A"
+     }
+    ]
+   }
+  },
+  {
+   "say": "पहले Metricool पे free account बनाओ, और अपना Instagram creator account जोड़ो.",
+   "cap": "Pehle Metricool pe free account banao, aur apna Instagram creator account jodo.",
+   "focus": 0,
+   "chip": "01 / 04 · ACCOUNT"
+  },
+  {
+   "say": "अब Claude में Customize, फिर Connectors में जाओ, और Metricool search करो.",
+   "cap": "Ab Claude mein Customize, phir Connectors mein jao, aur Metricool search karo.",
+   "focus": 1,
+   "chip": "02 / 04 · CONNECTORS"
+  },
+  {
+   "say": "Connect दबाओ, login करो, और Grant Access दे दो.",
+   "cap": "Connect dabao, login karo, aur Grant Access de do.",
+   "focus": 2,
+   "chip": "03 / 04 · GRANT ACCESS"
+  },
+  {
+   "say": "अब बस बोलो, मेरी top तीन reels बताओ, और कल best time पे post schedule करो.",
+   "cap": "Ab bas bolo, meri top teen reels batao, aur kal best time pe post schedule karo.",
+   "focus": 3,
+   "chip": "04 / 04 · BAS BOLO"
+  },
+  {
+   "say": "और post करने से पहले, Claude तुमसे confirm करेगा.",
+   "cap": "Aur post karne se pehle, Claude tumse confirm karega.",
+   "focus": "keep",
+   "chip": "SAFE",
+   "sticker": "SAVE KARO",
+   "panel": {
+    "type": "list",
+    "word": "CLAUDE",
+    "title": "Ab Claude karega",
+    "rows": [
+     {
+      "icon": "table",
+      "text": "Analytics padhega",
+      "sub": "kaunsi reel chali"
+     },
+     {
+      "icon": "pencil",
+      "text": "Caption likhega",
+      "sub": "hashtags ke saath"
+     },
+     {
+      "icon": "calendar",
+      "text": "Best time pe schedule",
+      "sub": "tumhare OK ke baad"
+     }
+    ]
+   }
+  },
+  {
+   "say": "इसे उस दोस्त को भेजो, जो रोज़ posting भूल जाता है.",
+   "cap": "Ise us dost ko bhejo, jo roz posting bhool jaata hai.",
+   "focus": 4,
+   "chip": "ISKO BHEJO"
+  },
+  {
+   "say": "Comment करो INSTA, पूरे steps DM में भेज दूँगा.",
+   "cap": "Comment karo INSTA, poore steps DM mein bhej dunga.",
+   "focus": 5,
+   "chip": "COMMENT · INSTA"
+  }
+ ]
+}

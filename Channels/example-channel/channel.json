@@ -1,0 +1,89 @@
+{
+  "slug": "example-channel",
+  "name": "My AI Channel",
+  "niche": "AI tools, ChatGPT/Claude/Gemini tricks and free tech hacks explained in Hinglish",
+  "language": "Hinglish",
+  "handle": "my.handle",
+  "initials": "MA",
+  "platforms": [
+    "youtube",
+    "instagram",
+    "facebook"
+  ],
+  "posts_per_day": 4,
+  "post_times": [
+    "09:00",
+    "13:00",
+    "18:30",
+    "21:00"
+  ],
+  "template": "kinetic",
+  "look": {
+    "accent": "#C8102E",
+    "bg": "#F6F4EF",
+    "ink": "#151312",
+    "avatar": "brand/avatar.png",
+    "theme": "editorial",
+    "presenter": "brand/presenter.png",
+    "ink2": "#2B1A12",
+    "paper": "#F1E2B8"
+  },
+  "voice": {
+    "engine": "gemini",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "lang": "hi",
+    "note": "Free Gemini API key in Studio/.secrets/gemini.key (never commit it)"
+  },
+  "music": [
+    "infraction-dance-upbeat-creati.mp3",
+    "black-heat-wav-by-ross-bugden.mp3"
+  ],
+  "hashtags": [
+    "#aitools",
+    "#techhindi",
+    "#aihindi",
+    "#chatgpt",
+    "#keshavtechai"
+  ],
+  "credits": [],
+  "cta": "Follow karo aise hi videos ke liye",
+  "ai_generated": true,
+  "music_credits": {
+    "infraction-dance-upbeat-creati.mp3": "Music: \"Dance (Upbeat Creative Future Pop)\" by Infraction, CC BY 3.0 (Wikimedia Commons)",
+    "black-heat-wav-by-ross-bugden.mp3": "Music: \"Black Heat\" by Ross Bugden, CC BY 4.0 (Wikimedia Commons)"
+  },
+  "competitors": [
+    "ai.with.hemant",
+    "vanshh_ai",
+    "shashwat___agarwal",
+    "nexoratechai",
+    "hitesh___ai",
+    "circuitly_amann",
+    "nauman.visuals",
+    "prachinskillscareer",
+    "harshilrekhi",
+    "modernaicoder"
+  ],
+  "voice_edge_backup": {
+    "engine": "edge-tts",
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "+24%",
+    "pitch": "+0Hz",
+    "note": "User picked Madhur over Andrew/Brian on 2026-12-08"
+  },
+  "look_cinematic_backup": {
+    "accent": "#F2541B",
+    "bg": "#F6F4EF",
+    "ink": "#151312",
+    "avatar": "brand/avatar.png"
+  },
+  "look_pastel_backup": {
+    "accent": "#9C1C44",
+    "bg": "#F6F4EF",
+    "ink": "#151312",
+    "avatar": "brand/avatar.png",
+    "theme": "pastel",
+    "presenter": "brand/presenter.png"
+  }
+}

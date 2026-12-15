@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-16-1830-claude-limit-tips",
+ "template": "pastel",
+ "title": "Claude ki limit jaldi khatam? 5 official tips",
+ "caption": "Claude ki limit jaldi khatam ho jaati hai? 😩 Ye 5 tips (Claude ke official help page se):\n\n1️⃣ Naya topic = nayi chat\n2️⃣ Baar-baar wali files Project mein daalo\n3️⃣ Saare sawal ek hi message mein\n4️⃣ Simple kaam pe kam effort, faltu connectors off\n5️⃣ Settings → Usage mein limit dekhte raho\n\nUs dost ko bhejo jo har 2 ghante mein \"limit khatam\" bolta hai 😂\nComment karo LIMIT, poori list DM mein 📩",
+ "hashtags": [
+  "#claudeai",
+  "#aitips",
+  "#productivity",
+  "#aitools",
+  "#students",
+  "#aihindi",
+  "#keshavtechai"
+ ],
+ "freebie_keyword": "LIMIT",
+ "bubbles": [
+  "bolt",
+  "chat",
+  "file",
+  "clock",
+  "star",
+  "send",
+  "table",
+  "lock"
+ ],
+ "beats": [
+  {
+   "say": "Claude की limit बार बार खत्म हो जाती है? ये पाँच official tips try करो.",
+   "cap": "Claude ki limit baar baar khatam ho jaati hai? Ye paanch official tips try karo.",
+   "kicker": "LIMIT KHATAM?",
+   "scene": {
+    "type": "ring",
+    "from": 100,
+    "to": 3,
+    "max": 100,
+    "unit": "% limit bachi",
+    "label": "Har 2 ghante mein yahi?"
+   }
+  },
+  {
+   "say": "पहली, नया topic, तो नई chat. लंबी chat हर message में ज़्यादा limit खाती है.",
+   "cap": "Pehli, naya topic, to nayi chat. Lambi chat har message mein zyada limit khaati hai.",
+   "kicker": "TIP 01",
+   "scene": {
+    "type": "vs",
+    "left": {
+     "title": "Lambi chat",
+     "items": [
+      "Sab topics",
+      "Har msg bhaari"
+     ]
+    },
+    "right": {
+     "title": "Nayi chat",
+     "items": [
+      "Naya topic",
+      "Halka context"
+     ]
+    }
+   }
+  },
+  {
+   "say": "दूसरी, जो files बार बार use होती हैं, उन्हें Project में डालो. वो cache होती हैं.",
+   "cap": "Doosri, jo files baar baar use hoti hain, unhe Project mein daalo. Wo cache hoti hain.",
+   "kicker": "TIP 02",
+   "scene": {
+    "type": "download",
+    "app": "Claude · Project",
+    "file": "notes-sem5.pdf",
+    "meta": "Project knowledge · cached",
+    "done": "Project mein add"
+   }
+  },
+  {
+   "say": "तीसरी, सारे सवाल एक ही message में पूछो.",
+   "cap": "Teesri, saare sawal ek hi message mein poochho.",
+   "kicker": "TIP 03",
+   "scene": {
+    "type": "prompt",
+    "app": "Claude",
+    "icon": "bolt",
+    "color": "#FF6B2C",
+    "text": "1) Summary do 2) 5 MCQ do 3) Galtiyan batao",
+    "chips": [
+     "1 message",
+     "3 kaam"
+    ]
+   }
+  },
+  {
+   "say": "चौथी, simple काम पे कम effort, और जो connectors नहीं चाहिए, उन्हें off करो.",
+   "cap": "Chauthi, simple kaam pe kam effort, aur jo connectors nahi chahiye, unhe off karo.",
+   "kicker": "TIP 04",
+   "scene": {
+    "type": "list",
+    "word": "OFF KARO",
+    "rows": [
+     {
+      "icon": "bolt",
+      "text": "Effort: Low",
+      "sub": "simple kaam ke liye"
+     },
+     {
+      "icon": "table",
+      "text": "Drive connector",
+      "sub": "zaroorat nahi to off",
+      "value": "OFF"
+     },
+     {
+      "icon": "search",
+      "text": "Web search",
+      "sub": "sirf jab chahiye",
+      "value": "OFF"
+     }
+    ]
+   }
+  },
+  {
+   "say": "पाँचवीं, Settings में Usage खोलो, और limit के bars देखते रहो.",
+   "cap": "Paanchvi, Settings mein Usage kholo, aur limit ke bars dekhte raho.",
+   "kicker": "TIP 05",
+   "sticker": "SAVE KARO",
+   "scene": {
+    "type": "stat",
+    "prefix": "",
+    "value": 62,
+    "label": "% session limit used · Settings → Usage",
+    "icon": "clock",
+    "color": "#7C5CFF",
+    "bars": [
+     62,
+     40,
+     25
+    ]
+   }
+  },
+  {
+   "say": "ये सब Claude के official help page से है, कोई jugaad नहीं.",
+   "cap": "Ye sab Claude ke official help page se hai, koi jugaad nahi.",
+   "kicker": "SOURCE",
+   "scene": {
+    "type": "hero",
+    "text": "OFFICIAL|TIPS",
+    "sub": "support.claude.com · Usage limit best practices"
+   }
+  },
+  {
+   "say": "इसे उस दोस्त को भेजो, जो हर दो घंटे में limit खत्म बोलता है.",
+   "cap": "Ise us dost ko bhejo, jo har do ghante mein limit khatam bolta hai.",
+   "kicker": "ISKO BHEJO",
+   "scene": {
+    "type": "chat",
+    "name": "Aman",
+    "messages": [
+     {
+      "me": true,
+      "text": "Bhai fir se limit khatam? 😂 ye dekh"
+     },
+     {
+      "text": "Arey ye toh kaam ka hai 🙏"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Comment करो LIMIT, पूरी list DM में भेज दूँगा.",
+   "cap": "Comment karo LIMIT, poori list DM mein bhej dunga.",
+   "scene": {
+    "type": "comment",
+    "keyword": "LIMIT",
+    "sub": "comment karo, poori list DM mein"
+   }
+  }
+ ]
+}

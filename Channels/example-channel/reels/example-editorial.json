@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-16-1300-claude-ultra-free",
+ "template": "kinetic",
+ "look": {
+  "theme": "editorial",
+  "accent": "#C8102E",
+  "ink2": "#2B1A12",
+  "paper": "#F1E2B8",
+  "seed": 6
+ },
+ "title": "Claude Ultra 6 mahine free, par kisko milega?",
+ "caption": "Claude Ultra 6 mahine FREE 🤯 Par sabko nahi!\n\nAnthropic ka official \"Claude for Open Source\" program. Inme se koi ek ho:\n✅ 12 mahine mein doosron ki repos mein 100+ merged PRs\n✅ Package ke 2 lakh+ monthly downloads ya 500+ dependent repos\n✅ Repo mein 20+ external contributors\n✅ Bade project (CPython, Node.js, Kubernetes...) ke core maintainer\n\n⚠️ \"Sabko free\" wale links se bacho. Apply sirf claude.com se.\n\nUs dost ko bhejo jo din raat GitHub pe rehta hai 👨‍💻\nComment karo ULTRA, official link DM mein 📩",
+ "hashtags": [
+  "#claudeai",
+  "#opensource",
+  "#github",
+  "#developers",
+  "#aitools",
+  "#aihindi",
+  "#keshavtechai"
+ ],
+ "freebie_keyword": "ULTRA",
+ "beats": [
+  {
+   "show": "CLAUDE *ULTRA*|6 MAHINE FREE",
+   "say": "Claude Ultra, छह महीने free. पर ये सबको नहीं मिलेगा.",
+   "cap": "Claude Ultra, chhe mahine free. Par ye sabko nahi milega.",
+   "visual": {
+    "type": "browser",
+    "url": "claude.com/contact-sales/claude-for-oss",
+    "brand": "Claude",
+    "title": "6 months of Claude Ultra on us",
+    "cta": "Apply now",
+    "tiles": [
+     "Maintainers",
+     "Contributors",
+     "Builders",
+     "Infra"
+    ]
+   },
+   "kicker": "OFFICIAL",
+   "pills": [
+    "OFFICIAL",
+    "FREE"
+   ]
+  },
+  {
+   "show": "KISKO|MILEGA?",
+   "say": "तो ये मिलेगा किसको? Open source पे काम करने वालों को.",
+   "cap": "To ye milega kisko? Open source pe kaam karne waalon ko.",
+   "visual": {
+    "type": "vfinder",
+    "icon": "code"
+   },
+   "kicker": "SAWAL",
+   "red": true,
+   "bigword": "OSS"
+  },
+  {
+   "show": "100+|MERGED PRs",
+   "say": "पिछले बारह महीने में, दूसरों की repos में सौ या ज़्यादा merged PRs.",
+   "cap": "Pichhle barah mahine mein, doosron ki repos mein sau ya zyada merged PRs.",
+   "visual": {
+    "type": "stat",
+    "value": 100,
+    "label": "merged PRs · 12 mahine"
+   },
+   "kicker": "YA TO",
+   "step": "RULE 01"
+  },
+  {
+   "show": "2 LAKH|DOWNLOADS",
+   "say": "या तुम्हारे packages के हर महीने दो लाख से ज़्यादा downloads हों.",
+   "cap": "Ya tumhare packages ke har mahine do lakh se zyada downloads hon.",
+   "visual": {
+    "type": "stat",
+    "value": 200,
+    "label": "hazaar+ downloads / mahina"
+   },
+   "kicker": "YA",
+   "step": "RULE 02"
+  },
+  {
+   "show": "20+|CONTRIBUTORS",
+   "say": "या तुम्हारी repo में बीस से ज़्यादा बाहर के contributors हों.",
+   "cap": "Ya tumhari repo mein bees se zyada bahar ke contributors hon.",
+   "visual": {
+    "type": "checklist",
+    "items": [
+     "20+ external contributors",
+     "Pichhle 12 mahine",
+     "Merged PRs"
+    ]
+   },
+   "kicker": "YA",
+   "step": "RULE 03"
+  },
+  {
+   "show": "FAKE LINKS|SE BACHO",
+   "say": "जो reels बोलती हैं सबको free मिलेगा, link पे click करो, उनसे बचो.",
+   "cap": "Jo reels bolti hain sabko free milega, link pe click karo, unse bacho.",
+   "visual": {
+    "type": "cross",
+    "text": "\"Free Claude link\""
+   },
+   "kicker": "SAVDHAAN",
+   "sticker": "SCAM ALERT"
+  },
+  {
+   "show": "APPLY|OFFICIAL PAGE",
+   "say": "Apply सिर्फ official page से करो, claude dot com पर.",
+   "cap": "Apply sirf official page se karo, claude dot com par.",
+   "visual": {
+    "type": "terminal",
+    "title": "claude.com/contact-sales/claude-for-oss",
+    "lines": [
+     "Apply now",
+     "GitHub profile link",
+     "Submit"
+    ]
+   },
+   "kicker": "KAISE",
+   "step": "APPLY"
+  },
+  {
+   "show": "BHEJO|DOST KO",
+   "say": "इसे उस दोस्त को भेजो, जो दिन रात GitHub पे रहता है.",
+   "cap": "Ise us dost ko bhejo, jo din raat GitHub pe rehta hai.",
+   "visual": {
+    "type": "vfinder",
+    "icon": "send"
+   },
+   "kicker": "ISKO BHEJO",
+   "red": true,
+   "bigword": "SHARE"
+  },
+  {
+   "show": "COMMENT|ULTRA",
+   "say": "Comment करो ULTRA, official link और rules DM में भेज दूँगा.",
+   "cap": "Comment karo ULTRA, official link aur rules DM mein bhej dunga.",
+   "visual": {
+    "type": "comment",
+    "keyword": "ULTRA"
+   },
+   "kicker": "AB TUMHARI BAARI",
+   "pills": [
+    "SAVE",
+    "FOLLOW"
+   ]
+  }
+ ]
+}
